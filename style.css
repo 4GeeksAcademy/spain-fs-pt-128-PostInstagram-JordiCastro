@@ -8,7 +8,7 @@ body{
 .post{
     background-color: white;
     width: 700px;
-    border: 1px solid red;
+    /*border: 1px solid red;*/
     margin: auto;
     margin-top: 20px;
 }
@@ -29,10 +29,16 @@ body{
 .post-body-icons{
     display: flex;
     justify-content: space-between;
+    margin: 0px 5px;
 }
 .post-body-icons-left, .post-body-icons-right{
     display: flex;
     align-items: center;
+}
+/*Sección de margenes para espaciado*/
+.post-body, .post-header{
+    margin: 10px 0px;
+    padding: 5px 0px;
 }
 .post-body-text{
     margin: 20px 10px;
@@ -40,7 +46,7 @@ body{
 .likes, .descripcion{
     margin: 20px 0px;
 }
-
+/*Implementación de la fuente de google "roboto"*/
 .roboto-font {
   font-family: "Roboto", sans-serif;
   font-optical-sizing: auto;
