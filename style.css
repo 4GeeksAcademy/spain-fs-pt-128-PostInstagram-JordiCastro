@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.post{
+    background-color: white;
+    width: 700px;
+    border: 1px solid red;
+    margin: auto;
+    margin-top: 20px;
+}
+.post-header{
+    display: flex;
+    justify-content: space-between;
+}
+.post-header-left, .post-header-right{
+    display: flex;
+    align-items: center;
+}
+.iconos{
+    font-size: xx-large;
+}
+.imagen{
+    width: 100%;
+}
+.post-body-icons{
+    display: flex;
+    justify-content: space-between;
+}
+.post-body-icons-left, .post-body-icons-right{
+    display: flex;
+    align-items: center;
+}
+.post-body-text{
+    margin: 20px 10px;
+}
+.likes, .descripcion{
+    margin: 20px 0px;
+}
+
+.roboto-font {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
